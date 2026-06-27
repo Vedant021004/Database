@@ -4,16 +4,6 @@ import pandas as pd
 conn = mysql.connector.connect(
     host="localhost",
     user="root",
-    password='',
-    database="world"
-)
-
-
-import mysql.connector
-
-conn = mysql.connector.connect(
-    host="localhost",
-    user="root",
     password="",
     database="world"
 )
